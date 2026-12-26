@@ -27,13 +27,10 @@
       "!.projen/tasks.json",
       "!.vscode/extensions.json",
       "!.vscode/settings.json",
-      "!Brewfile",
       "!cdk.json",
-      "!mise.toml",
       "!projenrc/tsconfig.json",
       "!test/tsconfig.json",
-      "!tsconfig.json",
-      "!vitest.config.ts"
+      "!tsconfig.json"
     ]
   },
   "formatter": {
